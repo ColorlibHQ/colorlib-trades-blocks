@@ -1,0 +1,1850 @@
+# Copyright (C) 2026 Colorlib
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Colorlib Trades 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/colorlib-trades\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-20T20:16:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: colorlib-trades\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Colorlib Trades"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/themes/colorlib-trades/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Locksmith, plumbing and roofing websites with service guides, project galleries and quote requests. Choose a design under Appearance > Starter Sites."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Colorlib"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/"
+msgstr ""
+
+#: functions.php:44
+msgid "Service area"
+msgstr ""
+
+#: functions.php:51
+msgid "Local trades"
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Callout prices"
+msgstr ""
+
+#: inc/edition.php:5
+msgid "What a visit costs"
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Review these sample charges and ask us to confirm travel and parts before dispatch."
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Visit · $45"
+msgstr ""
+
+#: inc/edition.php:5
+msgid "A daytime trip within the central service area."
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Rekey · $35"
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Labor per compatible cylinder, parts extra."
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Spare key · $9"
+msgstr ""
+
+#: inc/edition.php:5
+msgid "Per standard key, subject to availability."
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Bathroom planner"
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Plan a bathroom refresh"
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Pick a starting point for the visit. The team can review the scope and access on site."
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Fixture swap"
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Replace a tap or fit a new basin in the same position."
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Room renovation"
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Plan a new layout with your contractor."
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Water supply"
+msgstr ""
+
+#: inc/edition.php:6
+msgid "Discuss a change to the hot water setup."
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Roof materials"
+msgstr ""
+
+#: inc/edition.php:7
+msgid "A closer look at finishes"
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Compare roof finishes from recent projects. Ask the surveyor which options suit your property."
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Tile · Traditional"
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Warm clay tones and a repeating profile."
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Metal · Contemporary"
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Long panels and crisp edges at the eaves."
+msgstr ""
+
+#: inc/edition.php:7
+msgid "Shingles · Classic"
+msgstr ""
+
+#: inc/edition.php:7
+msgid "A textured surface in a range of muted colors."
+msgstr ""
+
+#: inc/enquiry.php:15
+msgid "Your name"
+msgstr ""
+
+#: inc/enquiry.php:21
+msgid "Email address"
+msgstr ""
+
+#: inc/enquiry.php:30
+#: inc/starter-content.php:90
+msgid "Service"
+msgstr ""
+
+#: inc/enquiry.php:34
+msgid "Choose a service"
+msgstr ""
+
+#: inc/enquiry.php:37
+msgid "Company"
+msgstr ""
+
+#: inc/enquiry.php:45
+msgid "Phone number"
+msgstr ""
+
+#: inc/enquiry.php:51
+msgid "How can we help?"
+msgstr ""
+
+#: inc/enquiry.php:62
+msgid "Link to drawings or a specification"
+msgstr ""
+
+#. translators: Placeholder of the optional drawings link field: how a web address begins.
+#: inc/enquiry.php:66
+msgid "https://"
+msgstr ""
+
+#: inc/enquiry.php:67
+msgid "Optional. Paste a link to a shared folder or file; this form cannot take attachments."
+msgstr ""
+
+#. translators: Shown by the browser when the drawings link does not start with http:// or https://.
+#: inc/enquiry.php:72
+msgid "A web address that starts with https:// or http://"
+msgstr ""
+
+#: inc/enquiry.php:79
+msgid "Subject"
+msgstr ""
+
+#: inc/enquiry.php:84
+msgid "Message"
+msgstr ""
+
+#: inc/enquiry.php:119
+msgid "Planned maintenance"
+msgstr ""
+
+#: inc/enquiry.php:120
+msgid "Design and build"
+msgstr ""
+
+#: inc/enquiry.php:121
+msgid "Breakdown and repair"
+msgstr ""
+
+#: inc/enquiry.php:122
+msgid "Process piping and plant rooms"
+msgstr ""
+
+#: inc/enquiry.php:123
+msgid "Steelwork and structures"
+msgstr ""
+
+#: inc/enquiry.php:124
+msgid "Something else"
+msgstr ""
+
+#: inc/enquiry.php:277
+msgid "Send request"
+msgstr ""
+
+#: inc/enquiry.php:278
+msgid "Send message"
+msgstr ""
+
+#: inc/enquiry.php:279
+msgid "Subscribe"
+msgstr ""
+
+#: inc/enquiry.php:323
+msgid "Leave this field empty"
+msgstr ""
+
+#: inc/enquiry.php:390
+msgid "Your request has been sent. Please wait for a reply before making plans."
+msgstr ""
+
+#: inc/enquiry.php:391
+msgid "Thank you — your message is with us. We will reply by email shortly."
+msgstr ""
+
+#: inc/enquiry.php:392
+msgid "Thank you — you are on the list for the next newsletter."
+msgstr ""
+
+#: inc/enquiry.php:397
+msgid "Please check the form: every field marked * needs an answer."
+msgstr ""
+
+#: inc/enquiry.php:398
+msgid "That email address does not look right."
+msgstr ""
+
+#: inc/enquiry.php:399
+msgid "That link does not look right. Paste the whole web address, starting with https://, or leave the field empty."
+msgstr ""
+
+#: inc/enquiry.php:400
+msgid "Sorry, that could not be sent. Please call or email us instead."
+msgstr ""
+
+#: inc/enquiry.php:401
+msgid "That form had been open a while and expired. Please send it again."
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:630
+#, php-format
+msgid "[%s] Website request"
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:632
+#, php-format
+msgid "[%s] Website message"
+msgstr ""
+
+#. translators: %s: site name.
+#: inc/enquiry.php:634
+#, php-format
+msgid "[%s] Newsletter sign-up"
+msgstr ""
+
+#: inc/experience.php:8
+msgid "Tire size"
+msgstr ""
+
+#: inc/experience.php:8
+msgid "Ingredients"
+msgstr ""
+
+#: inc/experience.php:9
+msgid "Previous photo"
+msgstr ""
+
+#: inc/experience.php:9
+msgid "Next photo"
+msgstr ""
+
+#: inc/experience.php:10
+msgid "Next story"
+msgstr ""
+
+#: inc/experience.php:10
+msgid "All"
+msgstr ""
+
+#: inc/experience.php:10
+msgid "Maximum price"
+msgstr ""
+
+#: inc/experience.php:11
+msgid "Filter choices"
+msgstr ""
+
+#: inc/experience.php:11
+msgid "Search by name"
+msgstr ""
+
+#: inc/experience.php:12
+msgid "No matches. Change the price or filter."
+msgstr ""
+
+#: inc/experience.php:12
+msgid "Reset"
+msgstr ""
+
+#: inc/experience.php:13
+msgid "Quantity"
+msgstr ""
+
+#: inc/experience.php:13
+msgid "Estimated total"
+msgstr ""
+
+#: inc/experience.php:14
+msgid "Check quantities"
+msgstr ""
+
+#: inc/experience.php:14
+msgid "Print"
+msgstr ""
+
+#: inc/experience.php:14
+msgid "Vehicle year, make and model"
+msgstr ""
+
+#: inc/experience.php:15
+msgid "First laptop"
+msgstr ""
+
+#: inc/experience.php:15
+msgid "Second laptop"
+msgstr ""
+
+#: inc/experience.php:15
+msgid "Price difference"
+msgstr ""
+
+#: inc/experience.php:16
+msgid "Shopping list"
+msgstr ""
+
+#: inc/experience.php:16
+msgid "Servings"
+msgstr ""
+
+#: inc/experience.php:16
+msgid "Add to plan"
+msgstr ""
+
+#: inc/experience.php:17
+msgid "Choose a dish to start your list."
+msgstr ""
+
+#: inc/experience.php:17
+msgid "completed"
+msgstr ""
+
+#: inc/experience.php:18
+msgid "Deliveries per month"
+msgstr ""
+
+#: inc/experience.php:18
+msgid "Monthly estimate"
+msgstr ""
+
+#: inc/experience.php:19
+msgid "Example prices in USD. Confirm the final cost before ordering."
+msgstr ""
+
+#: inc/experience.php:20
+msgid "Local preview. Nothing was sent."
+msgstr ""
+
+#: inc/experience.php:20
+msgid "Close photo"
+msgstr ""
+
+#: inc/experience.php:50
+msgid "Ingredients for two"
+msgstr ""
+
+#: inc/experience.php:51
+msgid "Method"
+msgstr ""
+
+#: inc/experience.php:90
+msgid "Choose dishes and adjust the portions. Your shopping list stays in this browser."
+msgstr ""
+
+#: inc/experience.php:96
+msgid "Bedside vase"
+msgstr ""
+
+#: inc/experience.php:96
+msgid "Kitchen table"
+msgstr ""
+
+#: inc/experience.php:96
+msgid "Reception desk"
+msgstr ""
+
+#: inc/experience.php:99
+msgid "Regular deliveries"
+msgstr ""
+
+#: inc/experience.php:161
+msgid "Studio gallery"
+msgstr ""
+
+#: inc/experience.php:161
+msgid "Plant gallery"
+msgstr ""
+
+#: inc/experience.php:161
+msgid "Recipe gallery"
+msgstr ""
+
+#: inc/experience.php:161
+msgid "Browse accessories"
+msgstr ""
+
+#: inc/experience.php:161
+msgid "Cover gallery"
+msgstr ""
+
+#: inc/experience.php:184
+msgid "Sample pricing"
+msgstr ""
+
+#: inc/experience.php:186
+msgid "Sample review"
+msgstr ""
+
+#: inc/experience.php:195
+msgid "Sample figures"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Service areas"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Downtown · 15–25 min"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Apartments and high street shops."
+msgstr ""
+
+#: inc/library.php:7
+msgid "Northside · 25–40 min"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Residential streets and garden offices."
+msgstr ""
+
+#: inc/library.php:7
+msgid "West End · 30–45 min"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Retail units and shared entrances."
+msgstr ""
+
+#: inc/library.php:7
+msgid "Moving day"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Permission"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Confirm permission for any change with the owner."
+msgstr ""
+
+#: inc/library.php:7
+msgid "Key count"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Agree how many authorized key holders need a copy."
+msgstr ""
+
+#: inc/library.php:7
+msgid "Appointment"
+msgstr ""
+
+#: inc/library.php:7
+msgid "Arrange access and confirm the final price before work starts."
+msgstr ""
+
+#: inc/library.php:9
+msgid "Access & security"
+msgstr ""
+
+#: inc/library.php:10
+msgid "Service finder"
+msgstr ""
+
+#: inc/library.php:11
+msgid "How we can help"
+msgstr ""
+
+#: inc/library.php:12
+msgid "Locksmith store"
+msgstr ""
+
+#: inc/library.php:13
+#: inc/library.php:36
+#: inc/library.php:61
+msgid "01"
+msgstr ""
+
+#: inc/library.php:13
+msgid "Call the workshop"
+msgstr ""
+
+#: inc/library.php:13
+#: inc/library.php:36
+msgid "02"
+msgstr ""
+
+#: inc/library.php:13
+msgid "Confirm access"
+msgstr ""
+
+#: inc/library.php:13
+#: inc/library.php:36
+#: inc/library.php:61
+msgid "03"
+msgstr ""
+
+#: inc/library.php:13
+msgid "Agree the price"
+msgstr ""
+
+#: inc/library.php:13
+msgid "04"
+msgstr ""
+
+#: inc/library.php:13
+msgid "Arrange a visit"
+msgstr ""
+
+#: inc/library.php:14
+msgid "Have a lock in mind?"
+msgstr ""
+
+#: inc/library.php:16
+msgid "Tips & tricks"
+msgstr ""
+
+#: inc/library.php:17
+msgid "New home checklist"
+msgstr ""
+
+#: inc/library.php:17
+msgid "Confirm permission and how many copies the household needs."
+msgstr ""
+
+#: inc/library.php:17
+msgid "Shared entrances"
+msgstr ""
+
+#: inc/library.php:17
+msgid "Agree who will manage the list of authorized users."
+msgstr ""
+
+#: inc/library.php:17
+msgid "When you call"
+msgstr ""
+
+#: inc/library.php:17
+msgid "Ask for the callout fee and whether parts are included."
+msgstr ""
+
+#: inc/library.php:18
+msgid "The locksmith explained the call-out fee over the phone."
+msgstr ""
+
+#: inc/library.php:19
+msgid "Home visit"
+msgstr ""
+
+#: inc/library.php:21
+msgid "Keys"
+msgstr ""
+
+#: inc/library.php:21
+msgid "Toolbox lock"
+msgstr ""
+
+#: inc/library.php:21
+msgid "Steel padlock"
+msgstr ""
+
+#: inc/library.php:21
+msgid "Padlock"
+msgstr ""
+
+#: inc/library.php:21
+msgid "Sliding bolt"
+msgstr ""
+
+#: inc/library.php:21
+msgid "Spare key"
+msgstr ""
+
+#: inc/library.php:22
+msgid "Locked out"
+msgstr ""
+
+#: inc/library.php:22
+msgid "Call for urgent help. Have proof of occupancy ready and ask about the call-out charge before dispatch."
+msgstr ""
+
+#: inc/library.php:22
+msgid "Regain access"
+msgstr ""
+
+#: inc/library.php:23
+msgid "New keys"
+msgstr ""
+
+#: inc/library.php:23
+msgid "Count the cylinders and keys you need, and tell us whether the old keys should stop working."
+msgstr ""
+
+#: inc/library.php:23
+msgid "Rekey a lock"
+msgstr ""
+
+#: inc/library.php:24
+msgid "Access control"
+msgstr ""
+
+#: inc/library.php:24
+msgid "List entry points, the number of users and any existing keypads or readers."
+msgstr ""
+
+#: inc/library.php:24
+msgid "Plan an installation"
+msgstr ""
+
+#: inc/library.php:25
+msgid "Safes"
+msgstr ""
+
+#: inc/library.php:25
+msgid "Have your safe brand, model and proof of ownership ready. Never include your combination in a form."
+msgstr ""
+
+#: inc/library.php:25
+msgid "Safe servicing"
+msgstr ""
+
+#: inc/library.php:26
+msgid "16"
+msgstr ""
+
+#: inc/library.php:26
+msgid "Branches"
+msgstr ""
+
+#: inc/library.php:26
+msgid "28k"
+msgstr ""
+
+#: inc/library.php:26
+msgid "Projects"
+msgstr ""
+
+#: inc/library.php:26
+msgid "25k"
+msgstr ""
+
+#: inc/library.php:26
+#: inc/library.php:51
+msgid "Customers"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Visit prices"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Planned call · $75"
+msgstr ""
+
+#: inc/library.php:30
+msgid "A weekday visit for a single fixture."
+msgstr ""
+
+#: inc/library.php:30
+msgid "Drain visit · $95"
+msgstr ""
+
+#: inc/library.php:30
+msgid "A first assessment for a slow or blocked drain."
+msgstr ""
+
+#: inc/library.php:30
+msgid "Project survey · $120"
+msgstr ""
+
+#: inc/library.php:30
+msgid "A room survey and written scope for a renovation."
+msgstr ""
+
+#: inc/library.php:30
+msgid "Landlords"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Agree a time"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Confirm a suitable appointment with the occupants."
+msgstr ""
+
+#: inc/library.php:30
+msgid "Identify the fixture"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Note the room and the issue for the plumber."
+msgstr ""
+
+#: inc/library.php:30
+msgid "Set a spending limit"
+msgstr ""
+
+#: inc/library.php:30
+msgid "Agree who can authorize extra work and where to send the invoice."
+msgstr ""
+
+#: inc/library.php:32
+msgid "Home visits"
+msgstr ""
+
+#: inc/library.php:33
+msgid "Repair guide"
+msgstr ""
+
+#: inc/library.php:34
+msgid "Plumbing for every home"
+msgstr ""
+
+#: inc/library.php:35
+msgid "On the job"
+msgstr ""
+
+#: inc/library.php:36
+#: inc/library.php:61
+msgid "06"
+msgstr ""
+
+#: inc/library.php:36
+msgid "Types of visit"
+msgstr ""
+
+#: inc/library.php:36
+msgid "Bathroom options"
+msgstr ""
+
+#: inc/library.php:36
+msgid "Point of contact"
+msgstr ""
+
+#: inc/library.php:36
+msgid "Ways to reach us"
+msgstr ""
+
+#: inc/library.php:37
+msgid "Got a leak? Get a quote."
+msgstr ""
+
+#: inc/library.php:39
+msgid "Visit checklist"
+msgstr ""
+
+#: inc/library.php:40
+msgid "Tell us the room"
+msgstr ""
+
+#: inc/library.php:40
+msgid "Identify the fixture and when the problem first appeared."
+msgstr ""
+
+#: inc/library.php:40
+msgid "Tenant visits"
+msgstr ""
+
+#: inc/library.php:40
+msgid "Agree access with the occupants and name the person who can approve work."
+msgstr ""
+
+#: inc/library.php:40
+msgid "Plan a renovation"
+msgstr ""
+
+#: inc/library.php:40
+msgid "Share the room dimensions and whether you plan to move fixtures."
+msgstr ""
+
+#: inc/library.php:41
+msgid "They found the worn cartridge and wiped the worktop afterwards."
+msgstr ""
+
+#: inc/library.php:42
+msgid "Kitchen repair"
+msgstr ""
+
+#: inc/library.php:45
+#: inc/starter-content.php:44
+msgid "Leak repairs"
+msgstr ""
+
+#: inc/library.php:45
+msgid "Note the room and whether the leak is constant or intermittent. Tell us about visible damage and when it started."
+msgstr ""
+
+#: inc/library.php:45
+msgid "Where is the leak?"
+msgstr ""
+
+#: inc/library.php:46
+#: inc/starter-content.php:45
+msgid "Drain clearing"
+msgstr ""
+
+#: inc/library.php:46
+msgid "List the sinks, baths and toilets that are draining slowly. Mention previous blockages and any products used."
+msgstr ""
+
+#: inc/library.php:46
+msgid "Which drains are affected?"
+msgstr ""
+
+#: inc/library.php:47
+msgid "Hot water"
+msgstr ""
+
+#: inc/library.php:47
+msgid "Include your heater type and model if known, and whether the problem affects every tap."
+msgstr ""
+
+#: inc/library.php:47
+msgid "Tell us about the system"
+msgstr ""
+
+#: inc/library.php:48
+msgid "Bathroom plumbing"
+msgstr ""
+
+#: inc/library.php:48
+msgid "Tell us which fixtures are staying and which need moving. Include your preferred dates and the floor plan if available."
+msgstr ""
+
+#: inc/library.php:48
+msgid "A new bathroom"
+msgstr ""
+
+#: inc/library.php:49
+msgid "Taps & fixtures"
+msgstr ""
+
+#: inc/library.php:49
+msgid "Describe the fixture, its finish and any replacement parts you have already purchased."
+msgstr ""
+
+#: inc/library.php:49
+msgid "Repair or replace?"
+msgstr ""
+
+#: inc/library.php:50
+#: inc/library.php:75
+msgid "Maintenance"
+msgstr ""
+
+#: inc/library.php:50
+msgid "List the fixtures to inspect, when they were last checked and any access restrictions."
+msgstr ""
+
+#: inc/library.php:50
+msgid "A planned visit"
+msgstr ""
+
+#: inc/library.php:51
+msgid "2,536"
+msgstr ""
+
+#: inc/library.php:51
+msgid "6,784"
+msgstr ""
+
+#: inc/library.php:51
+msgid "Completed jobs"
+msgstr ""
+
+#: inc/library.php:51
+msgid "1,059"
+msgstr ""
+
+#: inc/library.php:51
+msgid "Boilers serviced"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Roof inspection"
+msgstr ""
+
+#: inc/library.php:55
+#: inc/starter-content.php:75
+msgid "House"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Review the covering and flashing on a residential property."
+msgstr ""
+
+#: inc/library.php:55
+#: inc/library.php:71
+msgid "Commercial"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Plan access with your facilities team."
+msgstr ""
+
+#: inc/library.php:55
+#: inc/library.php:72
+#: inc/starter-content.php:71
+msgid "Skylights"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Arrange an inspection of roof windows and their surrounds."
+msgstr ""
+
+#: inc/library.php:55
+msgid "Project brief"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Property details"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Find the approximate build date and any previous roof invoices."
+msgstr ""
+
+#: inc/library.php:55
+msgid "Project goals"
+msgstr ""
+
+#: inc/library.php:55
+msgid "List the changes you want to discuss and a target start month."
+msgstr ""
+
+#: inc/library.php:55
+msgid "Site access"
+msgstr ""
+
+#: inc/library.php:55
+msgid "Nominate an on-site contact and agree a time for the survey."
+msgstr ""
+
+#: inc/library.php:57
+msgid "Solar-ready roofs"
+msgstr ""
+
+#: inc/library.php:58
+msgid "Project planner"
+msgstr ""
+
+#: inc/library.php:59
+msgid "Roofing services"
+msgstr ""
+
+#: inc/library.php:60
+msgid "Selected projects"
+msgstr ""
+
+#: inc/library.php:61
+msgid "05"
+msgstr ""
+
+#: inc/library.php:61
+msgid "Project types"
+msgstr ""
+
+#: inc/library.php:61
+msgid "Roof finishes"
+msgstr ""
+
+#: inc/library.php:61
+msgid "Portfolio views"
+msgstr ""
+
+#: inc/library.php:61
+msgid "Survey request"
+msgstr ""
+
+#: inc/library.php:62
+msgid "Arrange a roof inspection"
+msgstr ""
+
+#: inc/library.php:64
+msgid "From the roofline"
+msgstr ""
+
+#: inc/library.php:65
+msgid "Planning access"
+msgstr ""
+
+#: inc/library.php:65
+msgid "Confirm the building contact and hours of access before the survey."
+msgstr ""
+
+#: inc/library.php:65
+msgid "Compare finishes"
+msgstr ""
+
+#: inc/library.php:65
+msgid "Ask for a sample of the finish alongside your existing exterior colors."
+msgstr ""
+
+#: inc/library.php:65
+msgid "Project handover"
+msgstr ""
+
+#: inc/library.php:65
+msgid "Request the final scope, photos and maintenance notes together."
+msgstr ""
+
+#: inc/library.php:66
+msgid "The crew was tidy and polite, and the quote matched the final bill."
+msgstr ""
+
+#: inc/library.php:67
+msgid "Residential project"
+msgstr ""
+
+#: inc/library.php:69
+msgid "Roof panels"
+msgstr ""
+
+#: inc/library.php:69
+#: inc/starter-content.php:77
+msgid "Skylight"
+msgstr ""
+
+#: inc/library.php:69
+msgid "Roof installation"
+msgstr ""
+
+#: inc/library.php:69
+msgid "Clay tile"
+msgstr ""
+
+#: inc/library.php:69
+msgid "Roof replacement"
+msgstr ""
+
+#: inc/library.php:69
+#: inc/starter-content.php:76
+msgid "Metal roof"
+msgstr ""
+
+#: inc/library.php:70
+#: inc/starter-screen.php:224
+msgid "Home"
+msgstr ""
+
+#: inc/library.php:70
+msgid "Include the age of the roof, the current covering and visible signs of wear. Request an on-site inspection."
+msgstr ""
+
+#: inc/library.php:70
+msgid "Residential roofing"
+msgstr ""
+
+#: inc/library.php:71
+msgid "Describe the building use, access hours and any drainage concerns. Include the approximate roof area if known."
+msgstr ""
+
+#: inc/library.php:71
+msgid "Commercial roofing"
+msgstr ""
+
+#: inc/library.php:72
+msgid "Tell us which rooms need light, whether you need ventilation and how many openings you have in mind."
+msgstr ""
+
+#: inc/library.php:72
+msgid "Bring in daylight"
+msgstr ""
+
+#: inc/library.php:73
+msgid "Waterproofing"
+msgstr ""
+
+#: inc/library.php:73
+msgid "List any interior water marks, when they appear and previous repairs. We’ll inspect the roof on site."
+msgstr ""
+
+#: inc/library.php:73
+msgid "Weather protection"
+msgstr ""
+
+#: inc/library.php:74
+msgid "Gutters"
+msgstr ""
+
+#: inc/library.php:74
+msgid "Tell us the number of floors and any sections where rainwater overflows."
+msgstr ""
+
+#: inc/library.php:74
+msgid "Gutter cleaning"
+msgstr ""
+
+#: inc/library.php:75
+msgid "Inspection"
+msgstr ""
+
+#: inc/library.php:75
+msgid "$49"
+msgstr ""
+
+#: inc/library.php:75
+msgid "Roof survey, photo report and written findings."
+msgstr ""
+
+#: inc/library.php:75
+msgid "Repair"
+msgstr ""
+
+#: inc/library.php:75
+msgid "$79"
+msgstr ""
+
+#: inc/library.php:75
+msgid "Minor leaks, tile fixes and flashing repairs."
+msgstr ""
+
+#: inc/library.php:75
+msgid "$109"
+msgstr ""
+
+#: inc/library.php:75
+msgid "Two visits, gutter cleaning and a condition report."
+msgstr ""
+
+#: inc/library.php:75
+msgid "Full care"
+msgstr ""
+
+#: inc/library.php:75
+msgid "$149"
+msgstr ""
+
+#: inc/library.php:75
+msgid "Four visits, coating touch-ups and annual reporting."
+msgstr ""
+
+#: inc/library.php:76
+msgid "45"
+msgstr ""
+
+#: inc/library.php:76
+msgid "Years in business"
+msgstr ""
+
+#: inc/library.php:76
+msgid "8,500"
+msgstr ""
+
+#: inc/library.php:76
+msgid "Completed projects"
+msgstr ""
+
+#: inc/library.php:76
+msgid "30"
+msgstr ""
+
+#: inc/library.php:76
+msgid "Partners"
+msgstr ""
+
+#: inc/starter-content.php:9
+msgid "Locksmith"
+msgstr ""
+
+#: inc/starter-content.php:10
+msgid "Locksmith services for home & business."
+msgstr ""
+
+#: inc/starter-content.php:11
+msgid "Ask about access, replacement keys or a change of locks."
+msgstr ""
+
+#: inc/starter-content.php:12
+msgid "Request a call"
+msgstr ""
+
+#: inc/starter-content.php:13
+msgid "At your door"
+msgstr ""
+
+#: inc/starter-content.php:14
+msgid "We confirm permission and scope before work. You can review the labor charge and cost of any parts before agreeing to proceed."
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Lockouts"
+msgstr ""
+
+#: inc/starter-content.php:19
+msgid "Ask for availability in your area."
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Rekeying"
+msgstr ""
+
+#: inc/starter-content.php:20
+msgid "Plan a change after moving in."
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Access systems"
+msgstr ""
+
+#: inc/starter-content.php:21
+msgid "Discuss a shared entrance with our team."
+msgstr ""
+
+#: inc/starter-content.php:24
+msgid "Keys in a lock"
+msgstr ""
+
+#: inc/starter-content.php:25
+msgid "White door handle"
+msgstr ""
+
+#: inc/starter-content.php:26
+msgid "Door lever"
+msgstr ""
+
+#: inc/starter-content.php:27
+msgid "Keyhole"
+msgstr ""
+
+#: inc/starter-content.php:28
+msgid "Workshop tools"
+msgstr ""
+
+#: inc/starter-content.php:29
+msgid "Rack of keys"
+msgstr ""
+
+#: inc/starter-content.php:34
+msgid "Plumber"
+msgstr ""
+
+#: inc/starter-content.php:35
+msgid "We’re your plumber."
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "Dripping taps, blocked drains or no hot water? Get a clear price before work begins."
+msgstr ""
+
+#: inc/starter-content.php:37
+msgid "Request a plumber"
+msgstr ""
+
+#: inc/starter-content.php:38
+msgid "Make the visit count"
+msgstr ""
+
+#: inc/starter-content.php:39
+msgid "Let us know when someone can meet us and who approves work. We confirm the visit window and initial cost by phone."
+msgstr ""
+
+#: inc/starter-content.php:44
+msgid "Arrange a visit for a leaking fixture."
+msgstr ""
+
+#: inc/starter-content.php:45
+msgid "Describe the room and the affected drain."
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Bathroom projects"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "Plan a survey with the installation team."
+msgstr ""
+
+#: inc/starter-content.php:49
+msgid "Work beneath a sink"
+msgstr ""
+
+#: inc/starter-content.php:50
+msgid "Plumbing fitting"
+msgstr ""
+
+#: inc/starter-content.php:51
+#: inc/starter-content.php:54
+msgid "Pipes and connections"
+msgstr ""
+
+#: inc/starter-content.php:52
+msgid "Plumber examining a fitting"
+msgstr ""
+
+#: inc/starter-content.php:53
+msgid "Water supply valve"
+msgstr ""
+
+#: inc/starter-content.php:59
+msgid "Roofing"
+msgstr ""
+
+#: inc/starter-content.php:60
+msgid "Roofing built to last."
+msgstr ""
+
+#: inc/starter-content.php:61
+msgid "Inspections and installations for homes, businesses and shared spaces."
+msgstr ""
+
+#: inc/starter-content.php:62
+msgid "Request a survey"
+msgstr ""
+
+#: inc/starter-content.php:63
+msgid "From survey to handover"
+msgstr ""
+
+#: inc/starter-content.php:64
+msgid "We document the existing covering and discuss finish options. You receive a scope of work and a proposed schedule to review."
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Homes"
+msgstr ""
+
+#: inc/starter-content.php:69
+msgid "Tile and shingle projects."
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Commercial roofs"
+msgstr ""
+
+#: inc/starter-content.php:70
+msgid "Plan work around site access."
+msgstr ""
+
+#: inc/starter-content.php:71
+msgid "Review the roof opening and finish."
+msgstr ""
+
+#: inc/starter-content.php:74
+msgid "Installer beside a house"
+msgstr ""
+
+#: inc/starter-content.php:78
+msgid "Roofer at work"
+msgstr ""
+
+#: inc/starter-content.php:79
+msgid "Work on a roof"
+msgstr ""
+
+#: inc/starter-content.php:87
+msgid "Services"
+msgstr ""
+
+#: inc/starter-content.php:88
+msgid "Our process"
+msgstr ""
+
+#: inc/starter-content.php:89
+msgid "Contact"
+msgstr ""
+
+#: inc/starter-content.php:91
+msgid "Request a callback about your project. For urgent service, contact the team directly."
+msgstr ""
+
+#: inc/starter-core.php:25
+#: inc/starter-core.php:26
+#: inc/starter-screen.php:22
+#: inc/starter-screen.php:123
+msgid "Starter Sites"
+msgstr ""
+
+#: inc/starter-core.php:233
+msgctxt "Title of the posts page created on activation"
+msgid "Blog"
+msgstr ""
+
+#: inc/starter-core.php:261
+#: inc/starter-core.php:272
+#: inc/starter-core.php:301
+msgid "The starter styles could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:441
+msgid "A template part could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:473
+msgid "A required starter section is missing or contains a circular reference."
+msgstr ""
+
+#: inc/starter-core.php:477
+msgid "A required starter section is empty."
+msgstr ""
+
+#: inc/starter-core.php:499
+msgid "A required starter plugin is not active."
+msgstr ""
+
+#: inc/starter-core.php:503
+msgid "The starter page template is unavailable."
+msgstr ""
+
+#: inc/starter-core.php:510
+msgid "A starter page has no sections."
+msgstr ""
+
+#: inc/starter-core.php:520
+msgid "A starter page could not be prepared."
+msgstr ""
+
+#: inc/starter-core.php:531
+msgid "The starter style could not be loaded."
+msgstr ""
+
+#: inc/starter-core.php:551
+#: inc/starter-core.php:582
+msgid "This setup was undone. Choose a starter again to create a new site."
+msgstr ""
+
+#: inc/starter-core.php:586
+msgid "That starter site does not exist."
+msgstr ""
+
+#: inc/starter-core.php:638
+msgid "Setup stopped before it finished. Please try again."
+msgstr ""
+
+#: inc/starter-core.php:653
+#: inc/starter-core.php:831
+#: inc/starter-core.php:839
+msgid "Some setup changes could not be restored."
+msgstr ""
+
+#: inc/starter-core.php:677
+msgid "Another starter is being built. Wait for it to finish before trying again."
+msgstr ""
+
+#: inc/starter-core.php:723
+msgid "The setup recovery copy could not be saved."
+msgstr ""
+
+#: inc/starter-core.php:780
+msgid "There is no starter setup to undo."
+msgstr ""
+
+#: inc/starter-core.php:785
+#: inc/starter-core.php:800
+msgid "Pages or design settings have changed since setup. Undo is unavailable to protect your edits. Use page and style revisions to restore individual changes."
+msgstr ""
+
+#: inc/starter-core.php:821
+msgid "This setup is no longer the latest one. Refresh the starter screen."
+msgstr ""
+
+#: inc/starter-screen.php:34
+msgid "Explore starter sites and preview your design"
+msgstr ""
+
+#: inc/starter-screen.php:40
+msgid "You cannot change this site’s design."
+msgstr ""
+
+#: inc/starter-screen.php:60
+msgid "Choose a permitted logo."
+msgstr ""
+
+#: inc/starter-screen.php:68
+msgid "Confirm the design change before applying."
+msgstr ""
+
+#: inc/starter-screen.php:72
+msgid "Reload the starter and try again."
+msgstr ""
+
+#: inc/starter-screen.php:76
+msgid "Choose a starter to continue."
+msgstr ""
+
+#: inc/starter-screen.php:125
+msgid "Your previous design and homepage have been restored."
+msgstr ""
+
+#: inc/starter-screen.php:135
+msgid "Finish your website"
+msgstr ""
+
+#: inc/starter-screen.php:136
+msgid "Edit your copy and replace photos in each page. Review the navigation and test the main action before sharing."
+msgstr ""
+
+#: inc/starter-screen.php:142
+msgid "Edit design"
+msgstr ""
+
+#: inc/starter-screen.php:143
+msgid "View website"
+msgstr ""
+
+#: inc/starter-screen.php:154
+msgid "Undo restores your previous design and homepage. New pages and samples move to Trash or drafts."
+msgstr ""
+
+#: inc/starter-screen.php:155
+msgid "Undo last setup"
+msgstr ""
+
+#: inc/starter-screen.php:163
+msgid "Choose a starting point. Customize the text, photos and design in WordPress."
+msgstr ""
+
+#: inc/starter-screen.php:170
+msgid "Personalize and preview"
+msgstr ""
+
+#: inc/starter-screen.php:184
+msgid "All starter sites"
+msgstr ""
+
+#: inc/starter-screen.php:192
+msgid "Layout"
+msgstr ""
+
+#: inc/starter-screen.php:194
+msgid "Full website"
+msgstr ""
+
+#: inc/starter-screen.php:195
+msgid "One page"
+msgstr ""
+
+#: inc/starter-screen.php:198
+msgid "Site title"
+msgstr ""
+
+#: inc/starter-screen.php:200
+msgid "Choose logo"
+msgstr ""
+
+#: inc/starter-screen.php:201
+msgid "Headline"
+msgstr ""
+
+#: inc/starter-screen.php:202
+msgid "Public phone (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:203
+msgid "Hours (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:204
+msgid "Introduction"
+msgstr ""
+
+#: inc/starter-screen.php:208
+msgid "Details"
+msgstr ""
+
+#: inc/starter-screen.php:211
+msgid "Design and main action"
+msgstr ""
+
+#: inc/starter-screen.php:212
+msgid "Palette"
+msgstr ""
+
+#: inc/starter-screen.php:212
+msgid "Typography"
+msgstr ""
+
+#: inc/starter-screen.php:219
+msgid "Button label"
+msgstr ""
+
+#: inc/starter-screen.php:220
+msgid "External action URL (optional)"
+msgstr ""
+
+#: inc/starter-screen.php:223
+msgid "Preview page"
+msgstr ""
+
+#: inc/starter-screen.php:229
+msgid "Refresh preview"
+msgstr ""
+
+#: inc/starter-screen.php:230
+msgid "Publish new pages and apply the site title, logo, front page, navigation, header, footer and global styles. Existing pages stay available. Only the latest setup can be undone."
+msgstr ""
+
+#: inc/starter-screen.php:231
+msgid "Apply starter"
+msgstr ""
+
+#: inc/starter-screen.php:233
+msgid "Starter preview"
+msgstr ""
+
+#: inc/starter-setup.php:19
+msgid "Preview only. Links and forms are disabled. Nothing has been saved."
+msgstr ""
+
+#: inc/starter-setup.php:53
+msgid "This starter has no supporting sections."
+msgstr ""
+
+#: inc/starter-setup.php:61
+msgid "Enter a complete web address or leave the action URL empty."
+msgstr ""
+
+#: inc/starter-setup.php:108
+msgid "Choose an image you can edit in the Media Library."
+msgstr ""
+
+#: inc/starter-setup.php:182
+msgid "Header"
+msgstr ""
+
+#: inc/starter-setup.php:182
+msgid "Footer"
+msgstr ""
+
+#: inc/starter-setup.php:197
+msgid "Could not save your starter settings."
+msgstr ""
+
+#. translators: 1: the update host, 2: the list of values sent, 3: filter name.
+#: inc/updates.php:196
+#, php-format
+msgid "Colorlib Trades checks %1$s for updates twice a day and sends %2$s. No personal data and no site name is sent, and the identifier is a one-way hash. Add the %3$s filter to switch it off."
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Divider"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Brand"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Overlay"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "On Accent"
+msgstr ""
+
+#: theme.json
+#: styles/colors/colors-1-signature.json
+#: styles/colors/colors-2-signature.json
+#: styles/colors/colors-3-signature.json
+msgctxt "Color name"
+msgid "Accent Deep"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Caption"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page without title"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: styles/colors/colors-1-signature.json
+msgctxt "Style variation name"
+msgid "Locksmith"
+msgstr ""
+
+#: styles/colors/colors-2-signature.json
+msgctxt "Style variation name"
+msgid "Plumber"
+msgstr ""
+
+#: styles/colors/colors-3-signature.json
+msgctxt "Style variation name"
+msgid "Roofing"
+msgstr ""
+
+#: styles/typography/type-1-heading.json
+msgctxt "Style variation name"
+msgid "Signature"
+msgstr ""
+
+#: styles/typography/type-2-heading.json
+msgctxt "Style variation name"
+msgid "Alternative"
+msgstr ""

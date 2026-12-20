@@ -1,0 +1,144 @@
+{
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1240px"
+		},
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#152433"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#ffca3b"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f4f6f7"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#ffca3b"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#152433"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#152433"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#152433"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#152433"
+				}
+			]
+		},
+		"typography": {
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "1rem"
+				},
+				{
+					"slug": "x-small",
+					"name": "Caption",
+					"size": ".85rem"
+				}
+			],
+			"fontFamilies": [
+				{
+					"name": "Poppins",
+					"slug": "display",
+					"fontFamily": "Poppins, system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Poppins",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"src": [
+								"file:./assets/fonts/poppins-latin-700-normal.woff2"
+							]
+						}
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|display",
+					"fontWeight": "700",
+					"lineHeight": "1.12"
+				}
+			}
+		},
+		"typography": {
+			"fontFamily": "system-ui, sans-serif",
+			"lineHeight": "1.55",
+			"fontSize": "1.0625rem"
+		},
+		"color": {
+			"background": "var:preset|color|base",
+			"text": "var:preset|color|contrast"
+		},
+		"spacing": {
+			"blockGap": "1.25rem"
+		}
+	},
+	"customTemplates": [
+		{
+			"name": "page-no-title",
+			"title": "Page without title",
+			"postTypes": [
+				"page"
+			]
+		}
+	],
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer",
+			"area": "footer"
+		}
+	]
+}

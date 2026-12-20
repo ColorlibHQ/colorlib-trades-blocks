@@ -1,0 +1,65 @@
+{
+	"title": "Roofing",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#142c47"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#f6cb24"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f3f7fa"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#f6cb24"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#142c47"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#142c47"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#142c47"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#142c47"
+				}
+			]
+		}
+	}
+}

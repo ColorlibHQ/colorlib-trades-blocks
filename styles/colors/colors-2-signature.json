@@ -1,0 +1,65 @@
+{
+	"title": "Plumber",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#0c1c36"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#e31227"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f2f7fc"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#e31227"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#0c1c36"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#0c1c36"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#0c1c36"
+				}
+			]
+		}
+	}
+}

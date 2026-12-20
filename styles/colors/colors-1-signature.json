@@ -1,0 +1,65 @@
+{
+	"title": "Locksmith",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Base",
+					"color": "#ffffff"
+				},
+				{
+					"slug": "contrast",
+					"name": "Contrast",
+					"color": "#152433"
+				},
+				{
+					"slug": "primary",
+					"name": "Primary",
+					"color": "#ffca3b"
+				},
+				{
+					"slug": "surface",
+					"name": "Surface",
+					"color": "#f4f6f7"
+				},
+				{
+					"slug": "divider",
+					"name": "Divider",
+					"color": "#acb2b9"
+				},
+				{
+					"slug": "muted",
+					"name": "Muted",
+					"color": "#555960"
+				},
+				{
+					"slug": "accent",
+					"name": "Accent",
+					"color": "#ffca3b"
+				},
+				{
+					"slug": "brand",
+					"name": "Brand",
+					"color": "#152433"
+				},
+				{
+					"slug": "overlay",
+					"name": "Overlay",
+					"color": "#152433"
+				},
+				{
+					"slug": "on-accent",
+					"name": "On Accent",
+					"color": "#152433"
+				},
+				{
+					"slug": "accent-deep",
+					"name": "Accent Deep",
+					"color": "#152433"
+				}
+			]
+		}
+	}
+}
